@@ -1,0 +1,18 @@
+.left{
+    background-color: lightblue;
+}
+.center{
+    /* background-color: gray; */
+
+}
+.right{
+    background-color: lightblue;
+
+}
+
+.left-box{
+    width: 100%;
+    height: 150px;
+    background-color: yellow;
+    margin: 10px 0px;
+}
